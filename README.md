@@ -1,4 +1,4 @@
-# ultimate_fw — open-source 8BitDo Ultimate firmware updater for Linux
+# Open-source 8BitDo Ultimate firmware updater for Linux
 
 > **Note:** this tool was written by an AI (Claude) and reviewed by a human. It is a single script of under 600 lines, so you can read the whole thing before running it.
 
@@ -6,9 +6,9 @@ A single Python 3 file with no dependencies. It talks to `/dev/hidraw*` directly
 
 **This is an unofficial tool.**
 
-> **Newer models:** 8BitDo now offers an official web-based firmware updater at <https://web.8bitdo.com/>. If your controller is supported there, it is probably the safer choice. Older models are not supported by the web updater; this tool is meant for those.
+**Newer models:** 8BitDo now offers an official web-based firmware updater at <https://web.8bitdo.com/>. If your controller is supported there, it is probably the safer choice. Older models are not supported by the web updater; this tool is meant for those.
 
-> **Tested hardware: only the Ultimate 2.4G controller (PID 0x3012) and its 2.4G receiver/dongle (PID 0x3013).** Both have been successfully reflashed on real hardware with this tool.
+**Tested hardware: only the Ultimate 2.4G controller (PID 0x3012) and its 2.4G receiver/dongle (PID 0x3013).** Both have been successfully reflashed on real hardware with this tool.
 
 ## Supported devices
 
