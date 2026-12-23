@@ -1,0 +1,4 @@
+# Give the logged-in user access to 8BitDo HID devices (needed by ultimate_fw.py)
+# 2dc8:3208 = bootloader, 3012/3013 = Ultimate 2.4G controller/receiver,
+# 3109 = Ultimate 2.4G idle
+KERNEL=="hidraw*", ATTRS{idVendor}=="2dc8", ATTRS{idProduct}=="3208|3012|3013|3109", TAG+="uaccess"
