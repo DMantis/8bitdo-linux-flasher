@@ -17,6 +17,8 @@ A single Python 3 file with no dependencies. It talks to `/dev/hidraw*` directly
 | Ultimate 2.4G — controller | 0x3012 | 43 |
 | Ultimate 2.4G — receiver (dongle) | 0x3013 | 44 |
 
+For the firmware type codes of other 8BitDo devices, see [this post on updating 8BitDo firmware](https://ladis.cloud/blog/posts/firmware-update-8bitdo/index.html).
+
 Other 8BitDo models are not supported, and the tool will refuse to flash them. See [Contributing](#contributing) if you'd like to add one.
 
 ## Installation
